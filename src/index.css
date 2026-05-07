@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Youtube Sans";
+  src: url("./assets/fonts/youtube-font.woff2") format("truetype");
+}
+
+body {
+  font-family: "Youtube Sans", sans-serif;
+  background-color: black;
+}
