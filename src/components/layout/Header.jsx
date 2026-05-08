@@ -1,6 +1,9 @@
 import { Bell, Menu, Mic, Plus, Search } from "lucide-react";
+import ytIcon from "../../assets/youtube-icon.svg";
+import ytText from "../../assets/youtube-text.svg";
 
 const Header = () => {
+  
   return (
     <header className="sticky top-0 z-10 h-14 bg-black flex items-center justify-between px-4 text-white">
       {/* Left Section */}
@@ -10,8 +13,8 @@ const Header = () => {
         </button>
 
         <div className="flex items-center gap-[1.5px] cursor-pointer">
-          <img src="./src/assets/youtube-icon.svg" alt="Youtube ka logo hai ji" />
-          <img src="./src/assets/youtube-text.svg" alt="Youtube ka logo hai ji" />
+          <img src={ytIcon} alt="Youtube icon" />
+          <img src={ytText} alt="Youtube text" />
         </div>
       </div>
 
