@@ -4,7 +4,7 @@ A YouTube-inspired UI built with React and Vite. This project focuses on layout,
 
 ## Live Demo
 
-https://projects.ashish.pro/youtube
+[projects.ashish.pro/youtube](https://projects.ashish.pro/youtube)
 
 ## Features
 
